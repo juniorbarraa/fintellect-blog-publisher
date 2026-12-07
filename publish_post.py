@@ -127,7 +127,10 @@ def publish_post(blogger, blog_id, title, content_html, labels=None,
 
 
 def get_post(blogger, blog_id, post_id):
-    return blogger.posts().get(blogId=blog_id, postId=post_id).execute()
+    # view=AUTHOR: a visão padrão (READER) só enxerga posts publicados;
+    # rascunho recém-criado dá 404 sem ela.
+    return blogger.posts().get(blogId=blog_id, postId=post_id,
+                               view="AUTHOR").execute()
 
 
 def delete_post(blogger, blog_id, post_id):
