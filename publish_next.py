@@ -31,6 +31,7 @@ import argparse
 import json
 import os
 import sys
+import time
 from datetime import datetime, timezone
 
 import markdown
@@ -151,11 +152,26 @@ def test_publish(blogger, blog_id):
         labels=["teste"], status="DRAFT")
     post_id = resp["id"]
     print(f"Rascunho de teste criado: {post_id}")
-    got = get_post(blogger, blog_id, post_id)
-    print(f"Confirmado como rascunho: status={got.get('status')}, "
-          f"título={got.get('title')!r}")
-    delete_post(blogger, blog_id, post_id)
-    print("Rascunho de teste APAGADO. Pipeline OK — pode usar a fila real.")
+    try:
+        # A leitura logo após a criação pode dar 404 (propagação do Blogger).
+        got = None
+        last_err = None
+        for attempt in range(1, 4):
+            try:
+                got = get_post(blogger, blog_id, post_id)
+                break
+            except Exception as e:  # noqa: BLE001 — tenta de novo; o erro final é re-levantado
+                last_err = e
+                print(f"Tentativa {attempt}/3 de leitura falhou ({e}); aguardando 5s...")
+                time.sleep(5)
+        if got is None:
+            raise last_err
+        print(f"Confirmado como rascunho: status={got.get('status')}, "
+              f"título={got.get('title')!r}")
+    finally:
+        # Apaga mesmo se a confirmação falhar: nunca deixa rascunho órfão.
+        delete_post(blogger, blog_id, post_id)
+        print("Rascunho de teste APAGADO. Pipeline OK — pode usar a fila real.")
 
 
 def main():
