@@ -1,0 +1,5 @@
+# NUNCA commite credenciais nem artigos fora da fila.
+token.json
+client_secrets.json
+.env
+__pycache__/
