@@ -67,6 +67,23 @@
       "post_id": "1305756947176120634",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/claude-vs-chatgpt-for-personal-finance.html",
       "published_at": "2026-12-11T11:29:02.127021Z"
+    },
+    {
+      "id": "artigo-05-bear-market-vs-correction-vs-crash",
+      "file": "artigos/artigo-05-bear-market-vs-correction-vs-crash.md",
+      "title": "Bear Market vs Correction vs Crash: What's the Difference?",
+      "labels": [
+        "Market Crashes"
+      ],
+      "search_description": "Bear market vs correction explained: the 10% and 20% lines, what makes a crash different, and where the S&P 500 and Nasdaq stand this week.",
+      "status": "scheduled",
+      "publish_at": "2026-12-14T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #5 do plano de 18. Revisao completa da Joia em 11/12/2026 (numeros atuais de 10/12/2026 com data explicita no texto). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
