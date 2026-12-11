@@ -116,14 +116,17 @@
         "AI Finance"
       ],
       "search_description": "Use AI to track spending without connecting your bank: export a CSV, clean it, and paste one prompt into Claude or ChatGPT for a full audit.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-18T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #7 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #7 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "4911162437263710050",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/use-ai-to-track-spending-without.html",
+      "published_at": "2026-12-11T11:36:40.283723Z"
     }
   ]
 }
