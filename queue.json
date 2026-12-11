@@ -87,6 +87,23 @@
       "post_id": "3647864930499355830",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/bear-market-vs-correction-vs-crash.html",
       "published_at": "2026-12-11T11:31:18.965588Z"
+    },
+    {
+      "id": "artigo-06-index-funds-explained",
+      "file": "artigos/artigo-06-index-funds-explained.md",
+      "title": "What Are Index Funds? The Simplest Way to Start Investing",
+      "labels": [
+        "Investing Basics"
+      ],
+      "search_description": "What are index funds? A plain-English guide to how they work, what they cost, and a simple monthly example for beginners starting out.",
+      "status": "scheduled",
+      "publish_at": "2026-12-16T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #6 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
