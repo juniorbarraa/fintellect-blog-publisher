@@ -136,14 +136,17 @@
         "Market Crashes"
       ],
       "search_description": "Stock market crash history for beginners: every big fall since 1929, how deep it went, how long recovery took, and how often crashes happen.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-20T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #8 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #8 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "7784389848062668609",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/stock-market-crash-history-how-deep-and.html",
+      "published_at": "2026-12-11T11:40:40.999288Z"
     }
   ]
 }
