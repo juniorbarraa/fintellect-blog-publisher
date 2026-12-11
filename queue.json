@@ -76,14 +76,17 @@
         "Market Crashes"
       ],
       "search_description": "Bear market vs correction explained: the 10% and 20% lines, what makes a crash different, and where the S&P 500 and Nasdaq stand this week.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-14T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #5 do plano de 18. Revisao completa da Joia em 11/12/2026 (numeros atuais de 10/12/2026 com data explicita no texto). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #5 do plano de 18. Revisao completa da Joia em 11/12/2026 (numeros atuais de 10/12/2026 com data explicita no texto). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "3647864930499355830",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/bear-market-vs-correction-vs-crash.html",
+      "published_at": "2026-12-11T11:31:18.965588Z"
     }
   ]
 }
