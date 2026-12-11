@@ -1,1 +1,49 @@
-{"blog":{"id":"3400170136970027436","name":"Fintellect Lab","url":"https://fintellectlab.blogspot.com"},"defaults":{"labels":["Fintellect Lab"],"language":"en","status":"live"},"items":[{"checks":{"humanizer":false,"no_ai_slop":false,"originality":false},"file":"artigos/exemplo-artigo.md","id":"exemplo-artigo","labels":["exemplo"],"note":"EXEMPLO DESATIVADO: o runner nunca publica itens com status disabled/example. Copie esta estrutura para um artigo real, mude id/file/title/labels/search_description, preencha publish_at se for agendar e marque os três checks como true — só depois de passar por Humanizer + No AI Slop + originalidade.","search_description":"Exemplo de item da fila. Não publicar.","status":"disabled","title":"EXEMPLO — Como entra um artigo na fila (não publicar)"}]}
+{
+  "blog": {
+    "id": "3400170136970027436",
+    "name": "Fintellect Lab",
+    "url": "https://fintellectlab.blogspot.com"
+  },
+  "defaults": {
+    "labels": [
+      "Fintellect Lab"
+    ],
+    "language": "en",
+    "status": "live"
+  },
+  "items": [
+    {
+      "checks": {
+        "humanizer": false,
+        "no_ai_slop": false,
+        "originality": false
+      },
+      "file": "artigos/exemplo-artigo.md",
+      "id": "exemplo-artigo",
+      "labels": [
+        "exemplo"
+      ],
+      "note": "EXEMPLO DESATIVADO: o runner nunca publica itens com status disabled/example. Copie esta estrutura para um artigo real, mude id/file/title/labels/search_description, preencha publish_at se for agendar e marque os três checks como true — só depois de passar por Humanizer + No AI Slop + originalidade.",
+      "search_description": "Exemplo de item da fila. Não publicar.",
+      "status": "disabled",
+      "title": "EXEMPLO — Como entra um artigo na fila (não publicar)"
+    },
+    {
+      "id": "artigo-03-what-to-do-when-the-stock-market-crashes",
+      "file": "artigos/artigo-03-what-to-do-when-the-stock-market-crashes.md",
+      "title": "What to Do When the Stock Market Crashes (Beginner's Playbook)",
+      "labels": [
+        "Market Crashes"
+      ],
+      "search_description": "What to do when the stock market crashes: a beginner's playbook to check your cash, avoid panic selling, and keep investing through the drop.",
+      "status": "scheduled",
+      "publish_at": "2026-12-11T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #3 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 11/12/2026. Junior autorizou agendar sem revisao dele (11/12). Search description manual no Blogger apos publicar."
+    }
+  ]
+}
