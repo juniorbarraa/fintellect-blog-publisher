@@ -104,14 +104,12 @@ def publish_post(blogger, blog_id, title, content_html, labels=None,
         "content": content_html,
         "labels": labels,
     }
-    kwargs = {"blogId": blog_id, "body": body, "isDraft": status == "DRAFT"}
     if status == "SCHEDULED":
-        kwargs["publishDate"] = publish_at
-    elif status == "LIVE":
-        kwargs["publishDate"] = None
-    # A API v3 ignora publishDate em posts LIVE; em SCHEDULED ela agenda.
-    if kwargs.get("publishDate") is None:
-        kwargs.pop("publishDate", None)
+        # Blogger API v3: posts.insert nao aceita publishDate; a data de
+        # agendamento vai no campo "published" do recurso (RFC 3339).
+        # Data futura + isDraft=False = post agendado.
+        body["published"] = publish_at
+    kwargs = {"blogId": blog_id, "body": body, "isDraft": status == "DRAFT"}
     try:
         resp = blogger.posts().insert(**kwargs).execute()
     except HttpError as e:
