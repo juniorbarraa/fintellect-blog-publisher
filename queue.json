@@ -107,6 +107,23 @@
       "post_id": "7282977343037491327",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/what-are-index-funds-simplest-way-to.html",
       "published_at": "2026-12-11T11:33:50.375520Z"
+    },
+    {
+      "id": "artigo-07-use-ai-to-audit-your-spending",
+      "file": "artigos/artigo-07-use-ai-to-audit-your-spending.md",
+      "title": "Use AI to Track Spending Without Sharing Your Password",
+      "labels": [
+        "AI Finance"
+      ],
+      "search_description": "Use AI to track spending without connecting your bank: export a CSV, clean it, and paste one prompt into Claude or ChatGPT for a full audit.",
+      "status": "scheduled",
+      "publish_at": "2026-12-18T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #7 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
