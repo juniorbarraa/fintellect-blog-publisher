@@ -127,6 +127,23 @@
       "post_id": "4911162437263710050",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/use-ai-to-track-spending-without.html",
       "published_at": "2026-12-11T11:36:40.283723Z"
+    },
+    {
+      "id": "artigo-08-stock-market-crash-history",
+      "file": "artigos/artigo-08-stock-market-crash-history.md",
+      "title": "Stock Market Crash History: How Deep and How Often",
+      "labels": [
+        "Market Crashes"
+      ],
+      "search_description": "Stock market crash history for beginners: every big fall since 1929, how deep it went, how long recovery took, and how often crashes happen.",
+      "status": "scheduled",
+      "publish_at": "2026-12-20T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #8 do plano de 18. Revisao completa da Joia em 11/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
