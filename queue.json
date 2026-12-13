@@ -157,13 +157,16 @@
         "Fintech"
       ],
       "search_description": "How Pay My Billy works, who can join the pilot, the $1,000 monthly cap, Venmo payments, and why payment is never guaranteed.",
-      "status": "pending",
+      "status": "done",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Extra news article approved by Junior 13/12/2026 (Manda brasa). RED validity, official FAQ rechecked 13/12/2026 before publishing. US-only warning included. Search description manual in Blogger after publishing."
+      "note": "Extra news article approved by Junior 13/12/2026 (Manda brasa). RED validity, official FAQ rechecked 13/12/2026 before publishing. US-only warning included. Search description manual in Blogger after publishing.",
+      "post_id": "1087137177348166950",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/pay-my-billy-strangers-are-swiping-to.html",
+      "published_at": "2026-12-13T22:17:22.939375Z"
     }
   ]
 }
