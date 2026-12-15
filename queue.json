@@ -176,14 +176,17 @@
         "Investing Basics"
       ],
       "search_description": "ETFs vs index funds vs stocks: what each one is, how they overlap, what they cost, and which fits a beginner building a first portfolio.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-21T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #9 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet reconferido, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #9 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet reconferido, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "7035227312403720701",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/etfs-vs-index-funds-vs-stocks-whats.html",
+      "published_at": "2026-12-15T12:29:06.422920Z"
     },
     {
       "id": "artigo-10-how-much-money-to-start-investing",
