@@ -196,14 +196,17 @@
         "Investing Basics"
       ],
       "search_description": "How much money to start investing? An honest look at $0, $50 and $500, fractional shares, account minimums and what actually changes at each level.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-23T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #10 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #10 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "6793190657493274035",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/how-much-money-to-start-investing.html",
+      "published_at": "2026-12-15T12:29:45.386578Z"
     }
   ]
 }
