@@ -167,6 +167,40 @@
       "post_id": "1087137177348166950",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/pay-my-billy-strangers-are-swiping-to.html",
       "published_at": "2026-12-13T22:17:22.939375Z"
+    },
+    {
+      "id": "artigo-09-etfs-vs-index-funds-vs-stocks",
+      "file": "artigos/artigo-09-etfs-vs-index-funds-vs-stocks.md",
+      "title": "ETFs vs Index Funds vs Stocks: What's the Difference?",
+      "labels": [
+        "Investing Basics"
+      ],
+      "search_description": "ETFs vs index funds vs stocks: what each one is, how they overlap, what they cost, and which fits a beginner building a first portfolio.",
+      "status": "pending",
+      "publish_at": "2026-12-21T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #9 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet reconferido, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+    },
+    {
+      "id": "artigo-10-how-much-money-to-start-investing",
+      "file": "artigos/artigo-10-how-much-money-to-start-investing.md",
+      "title": "How Much Money to Start Investing? A Beginner's Guide",
+      "labels": [
+        "Investing Basics"
+      ],
+      "search_description": "How much money to start investing? An honest look at $0, $50 and $500, fractional shares, account minimums and what actually changes at each level.",
+      "status": "pending",
+      "publish_at": "2026-12-23T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #10 do plano de 18. Revisao completa da Joia em 15/12/2026 (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles). Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
