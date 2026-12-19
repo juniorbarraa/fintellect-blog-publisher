@@ -207,6 +207,40 @@
       "post_id": "6793190657493274035",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/how-much-money-to-start-investing.html",
       "published_at": "2026-12-15T12:29:45.386578Z"
+    },
+    {
+      "id": "artigo-11-ai-stock-predictions",
+      "file": "artigos/artigo-11-ai-stock-predictions.md",
+      "title": "AI Stock Predictions: Can ChatGPT or Claude Beat the Market?",
+      "labels": [
+        "AI Finance"
+      ],
+      "search_description": "AI stock predictions from ChatGPT or Claude sound smart, but can they beat the market? What AI does well, what it invents, and scam signs.",
+      "status": "scheduled",
+      "publish_at": "2026-12-25T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #11 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 19/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+    },
+    {
+      "id": "artigo-12-should-you-sell-everything-when-market-crashes",
+      "file": "artigos/artigo-12-should-you-sell-everything-when-market-crashes.md",
+      "title": "Should You Sell Everything When the Market Crashes?",
+      "labels": [
+        "Market Crashes"
+      ],
+      "search_description": "Should you sell everything when the market crashes? See the panic-selling math, when selling can make sense, and calmer moves to make instead.",
+      "status": "scheduled",
+      "publish_at": "2026-12-27T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #12 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 19/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
