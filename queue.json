@@ -256,14 +256,17 @@
         "Investing Basics"
       ],
       "search_description": "How does compound interest work? See what $100 a month could grow to in 10, 20 and 30 years, and why starting at 25 beats starting at 35.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-28T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #13 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #13 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "4836224831679291909",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/compound-interest-one-math-trick-that.html",
+      "published_at": "2026-12-23T12:28:09.294950Z"
     },
     {
       "id": "artigo-14-how-to-build-an-emergency-fund",
