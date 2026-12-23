@@ -247,6 +247,40 @@
       "post_id": "6399675136620921774",
       "post_url": "https://fintellectlab.blogspot.com/2026/12/should-you-sell-everything-when-market.html",
       "published_at": "2026-12-19T12:27:58.412065Z"
+    },
+    {
+      "id": "artigo-13-compound-interest",
+      "file": "artigos/artigo-13-compound-interest.md",
+      "title": "Compound Interest: The One Math Trick That Builds Wealth",
+      "labels": [
+        "Investing Basics"
+      ],
+      "search_description": "How does compound interest work? See what $100 a month could grow to in 10, 20 and 30 years, and why starting at 25 beats starting at 35.",
+      "status": "scheduled",
+      "publish_at": "2026-12-28T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #13 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+    },
+    {
+      "id": "artigo-14-how-to-build-an-emergency-fund",
+      "file": "artigos/artigo-14-how-to-build-an-emergency-fund.md",
+      "title": "How to Build an Emergency Fund (Even on a Tight Budget)",
+      "labels": [
+        "Everyday Money"
+      ],
+      "search_description": "Learn how to build an emergency fund on a tight budget, step by step: start with $500, then one month of essentials, then three months.",
+      "status": "scheduled",
+      "publish_at": "2026-12-30T12:00:00-03:00",
+      "checks": {
+        "humanizer": true,
+        "no_ai_slop": true,
+        "originality": true
+      },
+      "note": "Artigo #14 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
     }
   ]
 }
