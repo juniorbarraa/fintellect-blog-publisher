@@ -276,14 +276,17 @@
         "Everyday Money"
       ],
       "search_description": "Learn how to build an emergency fund on a tight budget, step by step: start with $500, then one month of essentials, then three months.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2026-12-30T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #14 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #14 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 23/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "8932893492601862879",
+      "post_url": "https://fintellectlab.blogspot.com/2026/12/how-to-build-emergency-fund-even-on.html",
+      "published_at": "2026-12-23T12:28:43.700766Z"
     }
   ]
 }
