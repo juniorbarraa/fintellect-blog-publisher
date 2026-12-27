@@ -316,14 +316,17 @@
         "Market Crashes"
       ],
       "search_description": "A crash-proof portfolio cannot avoid losses. Learn how diversification, allocation, cash reserves, and rebalancing help a portfolio survive a crash.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2027-01-03T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #16 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 27/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #16 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 27/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "4906843929534860908",
+      "post_url": "https://fintellectlab.blogspot.com/2027/01/crash-proof-portfolio-how-to-build-one.html",
+      "published_at": "2026-12-27T12:27:07.459937Z"
     }
   ]
 }
