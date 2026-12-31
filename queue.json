@@ -356,14 +356,17 @@
         "Investing Basics"
       ],
       "search_description": "How do dividends work? Learn yield, ex-dividend dates, reinvestment, taxes, and why a high yield can hide a falling price and a possible cut.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2027-01-06T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #18 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 31/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #18 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 31/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "6853401119637771930",
+      "post_url": "https://fintellectlab.blogspot.com/2027/01/how-do-dividends-work-yield-dates-and.html",
+      "published_at": "2026-12-31T12:30:07.660953Z"
     }
   ]
 }
