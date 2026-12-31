@@ -336,14 +336,17 @@
         "Investing Basics"
       ],
       "search_description": "401k vs IRA vs Roth IRA explained: get the full employer match first, then fund an IRA, then add more to your 401(k). See 2027 limits and taxes.",
-      "status": "scheduled",
+      "status": "done",
       "publish_at": "2027-01-04T12:00:00-03:00",
       "checks": {
         "humanizer": true,
         "no_ai_slop": true,
         "originality": true
       },
-      "note": "Artigo #17 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 31/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar."
+      "note": "Artigo #17 do plano de 18. Revisao completa da Joia (fact-sheet, Humanizer, No AI Slop, originalidade, checklist 22, professor de ingles) em 31/12/2026. Agendado sem revisao do Junior por decisao dele (11/12). Search description manual no Blogger apos publicar.",
+      "post_id": "7865594605227138942",
+      "post_url": "https://fintellectlab.blogspot.com/2027/01/401k-vs-ira-vs-roth-ira-which.html",
+      "published_at": "2026-12-31T12:29:30.398427Z"
     },
     {
       "id": "artigo-18-dividends-explained",
